@@ -1,0 +1,4 @@
+C:\Users\HP\source\repos\assigemt6\assigemt6\obj\Debug\net8.0\assigemt6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\assigemt6\assigemt6\obj\Debug\net8.0\assigemt6.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\assigemt6\assigemt6\obj\Debug\net8.0\assigemt6.AssemblyInfo.cs
+C:\Users\HP\source\repos\assigemt6\assigemt6\obj\Debug\net8.0\assigemt6.csproj.CoreCompileInputs.cache
