@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\bin\Debug\net8.0\assigment1oop.exe
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\bin\Debug\net8.0\assigment1oop.deps.json
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\bin\Debug\net8.0\assigment1oop.runtimeconfig.json
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\bin\Debug\net8.0\assigment1oop.dll
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\bin\Debug\net8.0\assigment1oop.pdb
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\obj\Debug\net8.0\assigment1oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\obj\Debug\net8.0\assigment1oop.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\obj\Debug\net8.0\assigment1oop.AssemblyInfo.cs
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\obj\Debug\net8.0\assigment1oop.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\obj\Debug\net8.0\assigment1oop.dll
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\obj\Debug\net8.0\refint\assigment1oop.dll
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\obj\Debug\net8.0\assigment1oop.pdb
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\obj\Debug\net8.0\assigment1oop.genruntimeconfig.cache
+C:\Users\HP\source\repos\assigment1oop\assigment1oop\obj\Debug\net8.0\ref\assigment1oop.dll
