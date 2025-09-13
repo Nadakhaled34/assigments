@@ -1,0 +1,4 @@
+C:\Users\HP\source\repos\LINQ01\LINQ01\obj\Debug\net8.0\LINQ01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\LINQ01\LINQ01\obj\Debug\net8.0\LINQ01.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\LINQ01\LINQ01\obj\Debug\net8.0\LINQ01.AssemblyInfo.cs
+C:\Users\HP\source\repos\LINQ01\LINQ01\obj\Debug\net8.0\LINQ01.csproj.CoreCompileInputs.cache
